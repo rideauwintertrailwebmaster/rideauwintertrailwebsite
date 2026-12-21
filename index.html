@@ -273,14 +273,27 @@ footer a{color:#fff}
       <path d="M-720 374 C-400 370 -150 368 -20 362 C260 332 520 310 820 302 S1120 298 1230 292 C1500 286 1750 284 1920 280" stroke-dasharray="2 10" stroke-linecap="round"/>
     </g>
     <g transform="translate(560 318)"><g class="skier">
-      <ellipse cx="0" cy="12" rx="44" ry="5" fill="var(--bankS)" opacity=".8"/>
-      <path d="M-46 8 L40 2" stroke="var(--deep)" stroke-width="4" stroke-linecap="round"/>
-      <path d="M-30 12 L52 6" stroke="var(--deep)" stroke-width="4" stroke-linecap="round"/>
-      <path d="M-10 6 L-2 -30 L12 4" stroke="#173b52" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M-2 -30 L6 -62" stroke="#1b7f45" stroke-width="15" stroke-linecap="round"/>
-      <circle cx="10" cy="-76" r="9" fill="#f1c9a5"/>
-      <path d="M1 -80 Q10 -94 20 -80Z" fill="#1b7f45"/><circle cx="10" cy="-92" r="4" fill="#fff"/>
-      <path d="M6 -58 L30 -36 L36 4 M4 -56 L-20 -38 L-34 6" stroke="#173b52" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+      <ellipse cx="0" cy="12" rx="56" ry="5" fill="var(--bankS)" opacity=".8"/>
+      <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <!-- far side: back leg + forward arm (opposite arm/leg, classic stride) -->
+        <path d="M-64 4 L14 4" stroke="#0e2c40" stroke-width="3.5"/><path d="M14 4 q6 0 8 -4" stroke="#0e2c40" stroke-width="3.5"/>
+        <path d="M0 -34 L-14 -15 L-29 1" stroke="#10283a" stroke-width="8"/>
+        <path d="M-33 3 L-23 3" stroke="#111" stroke-width="5"/>
+        <path d="M45 -47 L31 6" stroke="#3b4650" stroke-width="2.4"/><path d="M28 3 L35 4" stroke="#3b4650" stroke-width="2"/>
+        <path d="M15 -64 L29 -51 L42 -44" stroke="#14603a" stroke-width="6.5"/>
+        <circle cx="43" cy="-44" r="3.6" fill="#10283a" stroke="none"/>
+        <!-- body -->
+        <path d="M1 -34 L14 -64" stroke="#1b7f45" stroke-width="15"/>
+        <circle cx="22" cy="-76" r="8.5" fill="#f1c9a5" stroke="none"/>
+        <path d="M13 -79 Q20 -92 31 -80Z" fill="#1b7f45" stroke="none"/><circle cx="19" cy="-89" r="3.6" fill="#fff" stroke="none"/>
+        <!-- near side: forward leg + back arm -->
+        <path d="M0 -34 L22 -18 L19 5" stroke="#173b52" stroke-width="8.5"/>
+        <path d="M16 7 L28 7" stroke="#111" stroke-width="5"/>
+        <path d="M-22 9 L62 9" stroke="#173b52" stroke-width="3.5"/><path d="M62 9 q7 0 9 -5" stroke="#173b52" stroke-width="3.5"/>
+        <path d="M13 -63 L-1 -50 L-16 -46" stroke="#1b7f45" stroke-width="7"/>
+        <circle cx="-17" cy="-46" r="3.8" fill="#173b52" stroke="none"/>
+        <path d="M-14 -49 L-62 -4" stroke="#4a555e" stroke-width="2.4"/><path d="M-65 -6 L-59 -1" stroke="#4a555e" stroke-width="2"/>
+      </g>
     </g></g>
     <use href="#spruce" transform="translate(150 300) scale(1.25)"/><use href="#spruce" transform="translate(250 318) scale(.9)"/>
     <use href="#spruce" transform="translate(1010 304) scale(1.15)"/><use href="#spruce" transform="translate(1110 322) scale(1.4)"/>
