@@ -103,8 +103,6 @@ nav a.don{background:var(--red);color:#fff;margin-left:6px;padding:10px 16px;bor
 .scene{display:block;flex:none;width:100%;height:clamp(130px,min(19vw,30vh),280px);margin-top:clamp(-90px,max(-5vw,-8vh),-6px);position:relative;z-index:1;pointer-events:none}
 @media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.hero figure{order:-1}}
 @media(max-width:600px){.scene{margin-top:8px}}
-.skier{animation:glide 9s ease-in-out infinite alternate}
-@keyframes glide{from{transform:translateX(-30px)}to{transform:translateX(30px)}}
 /* facts */
 .facts{background:var(--deep);color:#fff;padding:22px max(5vw,16px)}
 .facts ul{list-style:none;margin:0 auto;padding:0;max-width:1180px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
@@ -272,29 +270,31 @@ footer a{color:#fff}
       <path d="M-720 404 C-400 400 -150 398 -20 392 C260 356 520 330 820 322 S1120 318 1230 312 C1500 306 1750 304 1920 300"/><path d="M-720 390 C-400 386 -150 384 -20 378 C260 344 520 320 820 312 S1120 308 1230 302 C1500 296 1750 294 1920 290"/>
       <path d="M-720 374 C-400 370 -150 368 -20 362 C260 332 520 310 820 302 S1120 298 1230 292 C1500 286 1750 284 1920 280" stroke-dasharray="2 10" stroke-linecap="round"/>
     </g>
-    <g transform="translate(560 318)"><g class="skier">
-      <ellipse cx="0" cy="12" rx="56" ry="5" fill="var(--bankS)" opacity=".8"/>
-      <g stroke-linecap="round" stroke-linejoin="round" fill="none">
-        <!-- far side: back leg + forward arm (opposite arm/leg, classic stride) -->
-        <path d="M-64 4 L14 4" stroke="#0e2c40" stroke-width="3.5"/><path d="M14 4 q6 0 8 -4" stroke="#0e2c40" stroke-width="3.5"/>
-        <path d="M0 -34 L-14 -15 L-29 1" stroke="#10283a" stroke-width="8"/>
-        <path d="M-33 3 L-23 3" stroke="#111" stroke-width="5"/>
-        <path d="M45 -47 L31 6" stroke="#3b4650" stroke-width="2.4"/><path d="M28 3 L35 4" stroke="#3b4650" stroke-width="2"/>
-        <path d="M15 -64 L29 -51 L42 -44" stroke="#14603a" stroke-width="6.5"/>
-        <circle cx="43" cy="-44" r="3.6" fill="#10283a" stroke="none"/>
-        <!-- body -->
-        <path d="M1 -34 L14 -64" stroke="#1b7f45" stroke-width="15"/>
-        <circle cx="22" cy="-76" r="8.5" fill="#f1c9a5" stroke="none"/>
-        <path d="M13 -79 Q20 -92 31 -80Z" fill="#1b7f45" stroke="none"/><circle cx="19" cy="-89" r="3.6" fill="#fff" stroke="none"/>
-        <!-- near side: forward leg + back arm -->
-        <path d="M0 -34 L22 -18 L19 5" stroke="#173b52" stroke-width="8.5"/>
-        <path d="M16 7 L28 7" stroke="#111" stroke-width="5"/>
-        <path d="M-22 9 L62 9" stroke="#173b52" stroke-width="3.5"/><path d="M62 9 q7 0 9 -5" stroke="#173b52" stroke-width="3.5"/>
-        <path d="M13 -63 L-1 -50 L-16 -46" stroke="#1b7f45" stroke-width="7"/>
-        <circle cx="-17" cy="-46" r="3.8" fill="#173b52" stroke="none"/>
-        <path d="M-14 -49 L-62 -4" stroke="#4a555e" stroke-width="2.4"/><path d="M-65 -6 L-59 -1" stroke="#4a555e" stroke-width="2"/>
+    <g class="skier"><animateMotion dur="34s" begin="-14s" repeatCount="indefinite" rotate="auto" path="M-760 390 C-400 386 -150 384 -20 378 C260 344 520 320 820 312 S1120 308 1230 302 C1500 296 1750 294 1960 290"/>
+      <g transform="translate(0 -7)">
+        <ellipse cx="-2" cy="11" rx="58" ry="5" fill="var(--bankS)" opacity=".8"/>
+        <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+          <animateTransform attributeName="transform" type="translate" dur="0.6s" repeatCount="indefinite" values="0 0;0 -2.5;0 0" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+          <path d="M-68 4 L16 4 q7 0 9 -5" stroke="#0e2c40" stroke-width="3.5"><animate attributeName="d" dur="1.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1" values="M-68 4 L16 4 q7 0 9 -5;M-22 4 L62 4 q7 0 9 -5;M-68 4 L16 4 q7 0 9 -5"/></path>
+          <path d="M45 -48 L31 4" stroke="#3b4650" stroke-width="2.4"><animate attributeName="d" dur="1.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1" values="M45 -48 L31 4;M-14 -49 L-62 -9;M45 -48 L31 4"/></path>
+          <path d="M27 1 L35 2" stroke="#3b4650" stroke-width="2"><animate attributeName="d" dur="1.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1" values="M27 1 L35 2;M-65 -11 L-59 -6;M27 1 L35 2"/></path>
+          <path d="M0 -34 L-14 -15 L-29 0" stroke="#10283a" stroke-width="8.5"><animate attributeName="d" dur="1.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1" values="M0 -34 L-14 -15 L-29 0;M0 -34 L22 -18 L19 0;M0 -34 L-14 -15 L-29 0"/></path>
+          <path d="M-33 2 L-21 2" stroke="#111" stroke-width="5"><animate attributeName="d" dur="1.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1" values="M-33 2 L-21 2;M16 2 L28 2;M-33 2 L-21 2"/></path>
+          <path d="M15 -64 L29 -51 L42 -44" stroke="#14603a" stroke-width="7"><animate attributeName="d" dur="1.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1" values="M15 -64 L29 -51 L42 -44;M15 -64 L-1 -50 L-16 -46;M15 -64 L29 -51 L42 -44"/></path>
+          <path d="M43 -44 h0" stroke="#10283a" stroke-width="7.5"><animate attributeName="d" dur="1.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1" values="M43 -44 h0;M-17 -46 h0;M43 -44 h0"/></path>
+          <path d="M1 -34 L14 -64" stroke="#1b7f45" stroke-width="15"/>
+          <circle cx="22" cy="-76" r="8.5" fill="#f1c9a5" stroke="none"/>
+          <path d="M13 -79 Q20 -92 31 -80Z" fill="#1b7f45" stroke="none"/><circle cx="19" cy="-89" r="3.6" fill="#fff" stroke="none"/>
+          <path d="M-22 9 L62 9 q7 0 9 -5" stroke="#173b52" stroke-width="3.5"><animate attributeName="d" dur="1.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1" values="M-22 9 L62 9 q7 0 9 -5;M-68 9 L16 9 q7 0 9 -5;M-22 9 L62 9 q7 0 9 -5"/></path>
+          <path d="M-14 -49 L-62 -4" stroke="#4a555e" stroke-width="2.4"><animate attributeName="d" dur="1.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1" values="M-14 -49 L-62 -4;M45 -48 L31 9;M-14 -49 L-62 -4"/></path>
+          <path d="M-65 -6 L-59 -1" stroke="#4a555e" stroke-width="2"><animate attributeName="d" dur="1.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1" values="M-65 -6 L-59 -1;M27 6 L35 7;M-65 -6 L-59 -1"/></path>
+          <path d="M0 -34 L22 -18 L19 5" stroke="#173b52" stroke-width="8.5"><animate attributeName="d" dur="1.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1" values="M0 -34 L22 -18 L19 5;M0 -34 L-14 -15 L-29 5;M0 -34 L22 -18 L19 5"/></path>
+          <path d="M16 7 L28 7" stroke="#111" stroke-width="5"><animate attributeName="d" dur="1.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1" values="M16 7 L28 7;M-33 7 L-21 7;M16 7 L28 7"/></path>
+          <path d="M13 -63 L-1 -50 L-16 -46" stroke="#1b7f45" stroke-width="7"><animate attributeName="d" dur="1.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1" values="M13 -63 L-1 -50 L-16 -46;M13 -63 L29 -51 L42 -44;M13 -63 L-1 -50 L-16 -46"/></path>
+          <path d="M-17 -46 h0" stroke="#173b52" stroke-width="7.5"><animate attributeName="d" dur="1.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1" values="M-17 -46 h0;M43 -44 h0;M-17 -46 h0"/></path>
+        </g>
       </g>
-    </g></g>
+    </g>
     <use href="#spruce" transform="translate(150 300) scale(1.25)"/><use href="#spruce" transform="translate(250 318) scale(.9)"/>
     <use href="#spruce" transform="translate(1010 304) scale(1.15)"/><use href="#spruce" transform="translate(1110 322) scale(1.4)"/>
     <use href="#spruce" transform="translate(-560 310) scale(1.2)"/><use href="#spruce" transform="translate(-450 322) scale(.85)"/><use href="#spruce" transform="translate(-260 300) scale(1)"/>
@@ -583,6 +583,9 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&siteNav.classList.contains('
 const dock=document.querySelector('.dock'),heroCta=document.querySelector('.hero .row');
 if('IntersectionObserver' in window){new IntersectionObserver(([e])=>dock.classList.toggle('on',!e.isIntersecting&&e.boundingClientRect.top<0)).observe(heroCta)}else dock.classList.add('on');
 }
+
+// respect reduced-motion: freeze the skier mid-scene
+try{if(matchMedia('(prefers-reduced-motion: reduce)').matches){const sv=document.querySelector('.scene');sv.pauseAnimations();sv.setCurrentTime(14)}}catch(e){}
 </script>
 </body>
 </html>
